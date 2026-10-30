@@ -425,6 +425,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/camera.s5e8535.so",
             ],
             shared_libs: [
+                "libui_shim",
                 "libutils",
                 "libhardware",
                 "libcutils",

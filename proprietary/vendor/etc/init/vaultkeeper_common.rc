@@ -14,5 +14,4 @@ service vaultkeeper_hal /vendor/bin/vendor.samsung.hardware.security.vaultkeeper
 on late-fs
     # vaultkeeper
     mkdir /dev/socket/vaultkeeper 0770 system system
-    start vaultkeeper
-    start vaultkeeper_hal
+    # Custom ROM: Samsung VaultKeeper TA has no stock VK ID.

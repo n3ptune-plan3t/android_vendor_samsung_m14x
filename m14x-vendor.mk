@@ -87,5 +87,4 @@ PRODUCT_PACKAGES += \
     libsensorlistener \
     libuniapi \
     libvpl \
-    vendor.samsung.hardware.thermal@1.0 \
     gpsd

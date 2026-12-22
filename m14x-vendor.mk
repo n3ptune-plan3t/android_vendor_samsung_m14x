@@ -6,6 +6,7 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/samsung/m14x
 
 PRODUCT_COPY_FILES += \
+    vendor/samsung/m14x/proprietary/vendor/etc/init/camera.unihal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camera.unihal.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/floating_feature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/floating_feature.xml \
     vendor/samsung/m14x/proprietary/vendor/etc/gnss/ca.pem:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/ca.pem \
     vendor/samsung/m14x/proprietary/vendor/etc/gnss/deleteLogCommands:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/deleteLogCommands \
@@ -87,4 +88,66 @@ PRODUCT_PACKAGES += \
     libsensorlistener \
     libuniapi \
     libvpl \
-    gpsd
+    gpsd \
+    camera.unihal.default \
+    com.samsung.android.camera.unihal.signed \
+    libBeauty_v4.camera.samsung \
+    libDLInterface.camera.samsung \
+    libDualCamBokehCapture.camera.samsung \
+    libFace_Landmark_API.camera.samsung \
+    libHprFace_GAE_api.camera.samsung \
+    libHpr_RecGAE_cvFeature_v1.0.camera.samsung \
+    libLocalTM_capture_core.camera.samsung \
+    libLocalTM_wrapper.camera.samsung \
+    libOpenCv.camera.samsung \
+    libSEF.quram \
+    lib_supernight_interface \
+    libarcsoft_super_night_raw \
+    libbeautyshot.arcsoft \
+    libdualcam_refocus_image \
+    libdualcam_refocus_video \
+    libexynosscaler \
+    libface_landmark.arcsoft \
+    libfocuspeaking \
+    libfocuspeaking.uniplugin@1.0 \
+    libhigh_dynamic_range_bokeh \
+    libhypermotion_core \
+    libhypermotion_interface \
+    libimgproc_sw.unifunc@common \
+    liblivefocus_capture_engine \
+    liblivefocus_capture_interface \
+    liblivefocus_preview_engine \
+    liblivefocus_preview_interface \
+    libmpbase \
+    libsavscmn \
+    libscaler_hw.unifunc \
+    libscaler_sw.unifunc \
+    libsnap_vndk \
+    libvideobeauty.arcsoft \
+    libvideobeauty_interface \
+    unihal_android \
+    unihal_cutils \
+    unihal_entry \
+    unihal_filter_unit \
+    unihal_main \
+    unihal_scenario \
+    unihal_uniplugin@1.0 \
+    abox_log \
+    com.samsung.android.biometrics.fingerprint.signed \
+    ffcirrus \
+    liblastaboxmsg \
+    audio.primary.s5e8535 \
+    lib_SamsungRec_07010 \
+    libaboxpcmdump \
+    libalsautils_sec \
+    libaudio-ril \
+    libaudioparamupdate \
+    libaudioproxy2 \
+    libaudioroute-samsung \
+    libdatamod \
+    librecordalive \
+    libsecaudiolevel \
+    libsehbluetooth_audio_session_aidl \
+    libtinyalsa-samsung \
+    vendor.samsung.hardware.bluetooth.audio-V1-ndk \
+    libcsc

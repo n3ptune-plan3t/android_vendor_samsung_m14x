@@ -413,6 +413,7 @@ cc_prebuilt_library_shared {
                 "libbase",
                 "liblog",
                 "libui",
+                "libui_shim",
                 "libcamera_metadata",
                 "libutilscallstack",
                 "libexynosutils",

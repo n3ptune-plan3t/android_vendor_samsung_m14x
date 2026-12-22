@@ -131,4 +131,8 @@ PRODUCT_PACKAGES += \
     unihal_filter_unit \
     unihal_main \
     unihal_scenario \
-    unihal_uniplugin@1.0
+    unihal_uniplugin@1.0 \
+    abox_log \
+    com.samsung.android.biometrics.fingerprint.signed \
+    ffcirrus \
+    liblastaboxmsg

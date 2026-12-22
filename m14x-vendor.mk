@@ -149,4 +149,5 @@ PRODUCT_PACKAGES += \
     libsecaudiolevel \
     libsehbluetooth_audio_session_aidl \
     libtinyalsa-samsung \
-    vendor.samsung.hardware.bluetooth.audio-V1-ndk
+    vendor.samsung.hardware.bluetooth.audio-V1-ndk \
+    libcsc

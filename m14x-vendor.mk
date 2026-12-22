@@ -135,4 +135,18 @@ PRODUCT_PACKAGES += \
     abox_log \
     com.samsung.android.biometrics.fingerprint.signed \
     ffcirrus \
-    liblastaboxmsg
+    liblastaboxmsg \
+    audio.primary.s5e8535 \
+    lib_SamsungRec_07010 \
+    libaboxpcmdump \
+    libalsautils_sec \
+    libaudio-ril \
+    libaudioparamupdate \
+    libaudioproxy2 \
+    libaudioroute-samsung \
+    libdatamod \
+    librecordalive \
+    libsecaudiolevel \
+    libsehbluetooth_audio_session_aidl \
+    libtinyalsa-samsung \
+    vendor.samsung.hardware.bluetooth.audio-V1-ndk

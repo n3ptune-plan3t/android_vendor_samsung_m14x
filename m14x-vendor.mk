@@ -13,6 +13,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/vendor/etc/gnss/gps.debug.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.debug.cfg \
     vendor/samsung/m14x/proprietary/vendor/etc/gnss/gps.issuetracker.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.issuetracker.cfg \
     vendor/samsung/m14x/proprietary/vendor/etc/gnss/hardware_factors.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/hardware_factors.conf \
+    vendor/samsung/m14x/proprietary/vendor/etc/init/camera.unihal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camera.unihal.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/init.gps.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gps.rc \
     vendor/samsung/m14x/proprietary/vendor/firmware/APDV_AUDIO_SLSI.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/APDV_AUDIO_SLSI.bin \
     vendor/samsung/m14x/proprietary/vendor/firmware/AP_AUDIO_SLSI.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/AP_AUDIO_SLSI.bin \
@@ -87,4 +88,47 @@ PRODUCT_PACKAGES += \
     libsensorlistener \
     libuniapi \
     libvpl \
-    gpsd
+    gpsd \
+    camera.unihal.default \
+    com.samsung.android.camera.unihal.signed \
+    libBeauty_v4.camera.samsung \
+    libDLInterface.camera.samsung \
+    libDualCamBokehCapture.camera.samsung \
+    libFace_Landmark_API.camera.samsung \
+    libHprFace_GAE_api.camera.samsung \
+    libHpr_RecGAE_cvFeature_v1.0.camera.samsung \
+    libLocalTM_capture_core.camera.samsung \
+    libLocalTM_wrapper.camera.samsung \
+    libOpenCv.camera.samsung \
+    libSEF.quram \
+    lib_supernight_interface \
+    libarcsoft_super_night_raw \
+    libbeautyshot.arcsoft \
+    libdualcam_refocus_image \
+    libdualcam_refocus_video \
+    libexynosscaler \
+    libface_landmark.arcsoft \
+    libfocuspeaking \
+    libfocuspeaking.uniplugin@1.0 \
+    libhigh_dynamic_range_bokeh \
+    libhypermotion_core \
+    libhypermotion_interface \
+    libimgproc_sw.unifunc@common \
+    liblivefocus_capture_engine \
+    liblivefocus_capture_interface \
+    liblivefocus_preview_engine \
+    liblivefocus_preview_interface \
+    libmpbase \
+    libsavscmn \
+    libscaler_hw.unifunc \
+    libscaler_sw.unifunc \
+    libsnap_vndk \
+    libvideobeauty.arcsoft \
+    libvideobeauty_interface \
+    unihal_android \
+    unihal_cutils \
+    unihal_entry \
+    unihal_filter_unit \
+    unihal_main \
+    unihal_scenario \
+    unihal_uniplugin@1.0

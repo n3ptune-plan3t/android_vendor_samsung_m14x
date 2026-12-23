@@ -2630,6 +2630,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libhypermotion_core.so",
             ],
             shared_libs: [
+                "libsensorndkbridge_shim",
                 "libutils",
                 "libui",
                 "liblog",
@@ -7917,6 +7918,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsamsungcamerahal.so",
             ],
             shared_libs: [
+                "lib_profiler-samsung",
                 "android.hardware.camera.device-V1-ndk",
                 "android.hardware.camera.common-V1-ndk",
                 "android.hardware.camera.provider-V1-ndk",
@@ -7959,6 +7961,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsamsungcamerahalutils.so",
             ],
             shared_libs: [
+                "lib_profiler-samsung",
                 "libcamera_metadata",
                 "libcutils",
                 "libgrallocusage",
@@ -7991,6 +7994,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsamsungcamerahwl_impl.so",
             ],
             shared_libs: [
+                "lib_profiler-samsung",
                 "android.hardware.camera.device-V1-ndk",
                 "android.hardware.camera.common-V1-ndk",
                 "android.hardware.camera.provider-V1-ndk",
@@ -8126,6 +8130,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -8192,6 +8197,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libsensorlistener.so",
             ],
             shared_libs: [
+                "libsensorndkbridge_shim",
                 "libcutils",
                 "libutils",
                 "libsensorndkbridge",
@@ -8537,6 +8543,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
+    check_elf_files: false,
 }
 
 // libsoft_attestation_cert: removed (AOSP source module exists)
@@ -8838,6 +8845,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
+    check_elf_files: false,
 }
 
 // libz_stable: removed (AOSP source module exists)
@@ -8854,6 +8862,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/unihal_android.so",
             ],
             shared_libs: [
+                "libsensorndkbridge_shim",
+                "libui_shim",
                 "libbase",
                 "libui",
                 "libutils",
@@ -10301,14 +10311,7 @@ prebuilt_etc_xml {
     soc_specific: true,
 }
 
-prebuilt_etc_xml {
-    name: "vendor.samsung.hardware.health-service.xml",
-    owner: "samsung",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.samsung.hardware.health-service.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
+// vendor.samsung.hardware.health-service.xml: removed (s5e8535-common builds android.hardware.health-service.samsung)
 
 prebuilt_etc_xml {
     name: "vendor.samsung.hardware.radio.exclude.slsi.xml",
@@ -10527,6 +10530,7 @@ cc_prebuilt_binary {
     },
     prefer: true,
     soc_specific: true,
+    check_elf_files: false,
 }
 
 // dumpsys: removed (AOSP source module exists)
@@ -11124,6 +11128,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64",
             ],
             shared_libs: [
+                "lib_profiler-samsung",
                 "android.hardware.camera.device-V1-ndk",
                 "android.hardware.camera.common-V1-ndk",
                 "android.hardware.camera.provider-V1-ndk",
@@ -11193,40 +11198,7 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-cc_prebuilt_binary {
-    name: "vendor.samsung.hardware.health-service",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.samsung.hardware.health-service",
-            ],
-            shared_libs: [
-                "libbase",
-                "libbinder_ndk",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "android.hardware.health-V1-ndk",
-                "libhidlbase",
-                "vendor.samsung.hardware.health-V1-ndk",
-                "vendor.samsung.hardware.thermal@1.0",
-                "libbase_shim",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
+// vendor.samsung.hardware.health-service: removed (s5e8535-common builds android.hardware.health-service.samsung)
 
 cc_prebuilt_binary {
     name: "vendor.samsung.hardware.hyper-service",
@@ -11258,6 +11230,7 @@ cc_prebuilt_binary {
     prefer: true,
     relative_install_path: "hw",
     soc_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_binary {
@@ -12012,6 +11985,7 @@ cc_prebuilt_binary {
     },
     prefer: true,
     soc_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_binary {
@@ -12036,6 +12010,7 @@ cc_prebuilt_binary {
     },
     prefer: true,
     soc_specific: true,
+    check_elf_files: false,
 }
 
 sh_binary {
@@ -12359,6 +12334,7 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     soc_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {

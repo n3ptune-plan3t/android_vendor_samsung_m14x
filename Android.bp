@@ -4069,7 +4069,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libteecl_vendor",
-    stem: "libteecl_vendor",
+    stem: "libteecl",
     owner: "samsung",
     strip: {
         none: true,

@@ -359,7 +359,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.audio.common@7.0-enums \
     android.media.audio.common.types-V1-cpp \
-    arm.graphics-V1-ndk \
     libGLES_mali \
     gnss_aidl_lib \
     audio.bluetooth.default \
@@ -609,7 +608,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.radio.channel-V1-ndk \
     vendor.samsung.hardware.radio.data-V1-ndk \
     vendor.samsung.hardware.radio.messaging-V1-ndk \
-    vendor.samsung.hardware.radio.network-V1-ndk \
     vendor.samsung.hardware.radio.sim-V1-ndk \
     vendor.samsung.hardware.security.drk@2.0 \
     vendor.samsung.hardware.security.engmode@1.0 \

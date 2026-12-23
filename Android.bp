@@ -6,6 +6,7 @@ soong_namespace {
     imports: [
         "device/samsung/m14x",
         "device/samsung/s5e8535-common",
+        "hardware/samsung",
         "hardware/samsung_slsi-linaro/exynos",
         "hardware/samsung_slsi-linaro/exynos/libaudio/audiohal_comv1",
         "hardware/samsung_slsi-linaro/graphics",
@@ -89,42 +90,7 @@ soong_namespace {
 
 // android.media.audio.common.types-V1-cpp: removed (partition conflict)
 
-cc_prebuilt_library_shared {
-    name: "arm.graphics-V1-ndk",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/arm.graphics-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/arm.graphics-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// arm.graphics-V1-ndk: removed (built from source aidl_interface in hardware/samsung*)
 
 // audioclient-types-aidl-cpp: removed (partition conflict)
 
@@ -9399,31 +9365,7 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "vendor.samsung.hardware.radio.network-V1-ndk",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.samsung.hardware.radio.network-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "vendor.samsung.hardware.radio-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
+// vendor.samsung.hardware.radio.network-V1-ndk: removed (built from source aidl_interface in hardware/samsung*)
 
 cc_prebuilt_library_shared {
     name: "vendor.samsung.hardware.radio.sim-V1-ndk",

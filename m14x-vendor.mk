@@ -56,7 +56,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.drm-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm-service.widevine.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service.rc \
-    vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.media.omx@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.omx@1.0-service.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.security.keymint-service.samsung.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.samsung.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/android.hardware.usb@1.3-service.coral.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb@1.3-service.coral.rc \
@@ -421,8 +420,6 @@ PRODUCT_PACKAGES += \
     arm.graphics-V1-ndk \
     libGLES_mali \
     gnss_aidl_lib \
-    android.hardware.graphics.allocator@4.0-impl \
-    android.hardware.graphics.mapper@4.0-impl \
     audio.bluetooth.default \
     audio.primary.s5e8535 \
     audio.sec_primary.default \
@@ -459,33 +456,23 @@ PRODUCT_PACKAGES += \
     lib_soundaliveresampler \
     lib_supernight_interface \
     libaboxpcmdump \
-    libacryl \
     libalsautils_sec \
     libarcsoft_super_night_raw \
-    libaudio-ril \
     libaudioparamupdate \
     libaudioproxy2 \
     libbeautyshot.arcsoft \
     libdatamod \
-    libdrmresource \
     libegis_fp_normal_sensor_test \
     libeis_core \
     libepic_helper \
     libepicoperator \
-    libexynosdisplay \
-    libexynosgraphicbuffer \
-    libexynosutils \
-    libexynosv4l2 \
     libface_landmark.arcsoft \
     libfloatingfeature \
     libgf_in_system_lib \
-    libgiantmscl \
     libgpudataproducer \
-    libhwjpeg \
     libhypermotion_core \
     libhypermotion_interface \
     libhypervintf \
-    libion_exynos \
     liblastaboxmsg \
     liblivefocus_capture_engine \
     liblivefocus_capture_interface \
@@ -518,7 +505,6 @@ PRODUCT_PACKAGES += \
     libspeakercalibration \
     libstagefright_foundation_vendor \
     libsynaFpSensorTestNwd \
-    libteecl \
     libucm_tlc_comm \
     libucm_tlc_direct_comm \
     libucm_tlc_tz_esecomm \
@@ -535,7 +521,7 @@ PRODUCT_PACKAGES += \
     libaudioeffectoffload \
     libaudiosaplus_sec \
     libmyspace \
-    libsamsungSoundbooster_plus \
+    libsamsungSoundbooster_plus_vendor \
     libswdap \
     libswspatializer \
     vendor.samsung.hardware.audio@1.0 \
@@ -598,7 +584,6 @@ PRODUCT_PACKAGES += \
     libcodec2_sec_vc1dec \
     libcodec2_soft_ac4dec \
     libcodec2_soft_eac3dec \
-    libcsc \
     libdeccfg \
     libdk_vnd_service_core \
     libdlrmsc \
@@ -612,7 +597,6 @@ PRODUCT_PACKAGES += \
     libengmode_server \
     libengmode_tlc \
     libexynos_migov \
-    libexynosscaler \
     libfocuspeaking \
     libfocuspeaking.uniplugin@1.0 \
     libformatConverter.unifunc \
@@ -743,8 +727,6 @@ PRODUCT_PACKAGES += \
     abox_log \
     add.tflite \
     cass \
-    cbd \
-    cld \
     dmd \
     emservice \
     enable_test_mode \
@@ -753,7 +735,6 @@ PRODUCT_PACKAGES += \
     fsdbg_vendor \
     android.hardware.drm-service.widevine \
     android.hardware.dumpstate-service \
-    android.hardware.graphics.allocator@4.0-service \
     android.hardware.power.samsung-service \
     android.hardware.usb@1.3-service.coral \
     android.hardware.wifi@1.0-service \
@@ -793,7 +774,6 @@ PRODUCT_PACKAGES += \
     mx_log_collection \
     mx_logger \
     mx_logger_dump \
-    secril_config_svc \
     slsi_wlan_udi_log \
     slsi_wlan_udi_log_decode \
     snap_utility_64 \

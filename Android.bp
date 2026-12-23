@@ -5,6 +5,10 @@
 soong_namespace {
     imports: [
         "device/samsung/m14x",
+        "device/samsung/s5e8535-common",
+        "hardware/samsung_slsi-linaro/exynos",
+        "hardware/samsung_slsi-linaro/graphics",
+        "hardware/samsung_slsi-linaro/interfaces",
     ],
 }
 
@@ -252,125 +256,9 @@ cc_prebuilt_library_shared {
 
 // android.hardware.gatekeeper@1.0-impl: removed (AOSP source module exists)
 
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.allocator@4.0-impl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl.so",
-            ],
-            shared_libs: [
-                "libhardware",
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libsync",
-                "libutils",
-                "libnativewindow",
-                "libhidlbase",
-                "libgralloctypes",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.graphics.allocator@4.0-impl.so",
-            ],
-            shared_libs: [
-                "libhardware",
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libsync",
-                "libutils",
-                "libnativewindow",
-                "libhidlbase",
-                "libgralloctypes",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
+// android.hardware.graphics.allocator@4.0-impl: removed (built from open-source hardware/samsung*)
 
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.mapper@4.0-impl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl.so",
-            ],
-            shared_libs: [
-                "libhardware",
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libsync",
-                "libutils",
-                "libnativewindow",
-                "libhidlbase",
-                "libgralloctypes",
-                "arm.graphics-V1-ndk",
-                "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl.so",
-            ],
-            shared_libs: [
-                "libhardware",
-                "liblog",
-                "libcutils",
-                "libion_exynos",
-                "libsync",
-                "libutils",
-                "libnativewindow",
-                "libhidlbase",
-                "libgralloctypes",
-                "arm.graphics-V1-ndk",
-                "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
+// android.hardware.graphics.mapper@4.0-impl: removed (built from open-source hardware/samsung*)
 
 // android.hardware.renderscript@1.0-impl: removed (AOSP source module exists)
 
@@ -2064,48 +1952,7 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "libacryl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libacryl.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libion_exynos",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libacryl.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libion_exynos",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// libacryl: removed (built from open-source hardware/samsung*)
 
 // libalsautils: removed (AOSP source module exists)
 
@@ -2189,48 +2036,7 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "libaudio-ril",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libaudio-ril.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libsecril-client",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libaudio-ril.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libsecril-client",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// libaudio-ril: removed (built from open-source hardware/samsung*)
 
 // libaudioclient_aidl_conversion: removed (AOSP source module exists)
 
@@ -2453,50 +2259,7 @@ cc_prebuilt_library_shared {
 
 // libdrm: removed (partition conflict)
 
-cc_prebuilt_library_shared {
-    name: "libdrmresource",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libdrmresource.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libdrm",
-                "liblog",
-                "libutils",
-                "libhardware",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libdrmresource.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libdrm",
-                "liblog",
-                "libutils",
-                "libhardware",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// libdrmresource: removed (built from open-source hardware/samsung*)
 
 // libeffects: removed (AIDL version conflict with AOSP 15)
 
@@ -2670,217 +2433,13 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "libexynosdisplay",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libexynosdisplay.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libhardware",
-                "libhardware_legacy",
-                "libutils",
-                "libsync",
-                "libacryl",
-                "libui",
-                "libion_exynos",
-                "libion",
-                "libexynosgraphicbuffer",
-                "libdrmresource",
-                "libdrm",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libexynosdisplay.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libhardware",
-                "libhardware_legacy",
-                "libutils",
-                "libsync",
-                "libacryl",
-                "libui",
-                "libion_exynos",
-                "libion",
-                "libexynosgraphicbuffer",
-                "libdrmresource",
-                "libdrm",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// libexynosdisplay: removed (built from open-source hardware/samsung*)
 
-cc_prebuilt_library_shared {
-    name: "libexynosgraphicbuffer",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libexynosgraphicbuffer.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libhardware",
-                "libgralloctypes",
-                "libhidlbase",
-                "libui",
-                "android.hardware.graphics.allocator@2.0",
-                "android.hardware.graphics.allocator@3.0",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.common@1.2",
-                "android.hardware.graphics.mapper@2.0",
-                "android.hardware.graphics.mapper@2.1",
-                "android.hardware.graphics.mapper@3.0",
-                "android.hardware.graphics.mapper@4.0",
-                "libion_exynos",
-                "libui_shim",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libexynosgraphicbuffer.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libhardware",
-                "libgralloctypes",
-                "libhidlbase",
-                "libui",
-                "android.hardware.graphics.allocator@2.0",
-                "android.hardware.graphics.allocator@3.0",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.common@1.2",
-                "android.hardware.graphics.mapper@2.0",
-                "android.hardware.graphics.mapper@2.1",
-                "android.hardware.graphics.mapper@3.0",
-                "android.hardware.graphics.mapper@4.0",
-                "libion_exynos",
-                "libui_shim",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// libexynosgraphicbuffer: removed (built from open-source hardware/samsung*)
 
-cc_prebuilt_library_shared {
-    name: "libexynosutils",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libexynosutils.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libhardware",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libexynosutils.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libhardware",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// libexynosutils: removed (built from open-source hardware/samsung*)
 
-cc_prebuilt_library_shared {
-    name: "libexynosv4l2",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libexynosv4l2.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libexynosutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libexynosv4l2.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libexynosutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// libexynosv4l2: removed (built from open-source hardware/samsung*)
 
 cc_prebuilt_library_shared {
     name: "libface_landmark.arcsoft",
@@ -2995,48 +2554,7 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "libgiantmscl",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libgiantmscl.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libion_exynos",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libgiantmscl.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libion_exynos",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// libgiantmscl: removed (built from open-source hardware/samsung*)
 
 cc_prebuilt_library_shared {
     name: "libgpudataproducer",
@@ -3081,52 +2599,7 @@ cc_prebuilt_library_shared {
 
 // libhidltransport: AOSP system lib, not a vendor prebuilt — removed to avoid partition conflict
 
-cc_prebuilt_library_shared {
-    name: "libhwjpeg",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libhwjpeg.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libion_exynos",
-                "libgiantmscl",
-                "libacryl",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libhwjpeg.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libion_exynos",
-                "libgiantmscl",
-                "libacryl",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// libhwjpeg: removed (built from open-source hardware/samsung*)
 
 cc_prebuilt_library_shared {
     name: "libhypermotion_core",
@@ -3269,44 +2742,7 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "libion_exynos",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libion_exynos.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libion",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libion_exynos.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libion",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    prefer: true,
-    soc_specific: true,
-}
+// libion_exynos: removed (built from open-source hardware/samsung*)
 
 cc_prebuilt_library_shared {
     name: "liblastaboxmsg",
@@ -5511,7 +4947,8 @@ cc_prebuilt_library_shared {
 // libreverbwrapper: removed (AOSP source module exists)
 
 cc_prebuilt_library_shared {
-    name: "libsamsungSoundbooster_plus",
+    name: "libsamsungSoundbooster_plus_vendor",
+    stem: "libsamsungSoundbooster_plus",
     owner: "samsung",
     strip: {
         none: true,
@@ -7777,31 +7214,7 @@ cc_prebuilt_library_shared {
 
 // libcppcose_rkp: removed (AOSP source module exists)
 
-cc_prebuilt_library_shared {
-    name: "libcsc",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcsc.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libexynosscaler",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
+// libcsc: removed (built from open-source hardware/samsung*)
 
 cc_prebuilt_library_shared {
     name: "libdeccfg",
@@ -8156,33 +7569,7 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "libexynosscaler",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libexynosscaler.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libacryl",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
+// libexynosscaler: removed (built from open-source hardware/samsung*)
 
 cc_prebuilt_library_shared {
     name: "libfocuspeaking",
@@ -11109,58 +10496,9 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-cc_prebuilt_binary {
-    name: "cbd",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/cbd",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libc",
-                "libselinux",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
+// cbd: removed (built from open-source hardware/samsung*)
 
-cc_prebuilt_binary {
-    name: "cld",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/cld",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libc",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
+// cld: removed (built from open-source hardware/samsung*)
 
 cc_prebuilt_binary {
     name: "dmd",
@@ -11377,34 +10715,7 @@ cc_prebuilt_binary {
 
 // android.hardware.gatekeeper@1.0-service: removed (AOSP source module exists)
 
-cc_prebuilt_binary {
-    name: "android.hardware.graphics.allocator@4.0-service",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.graphics.allocator@4.0-service",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.allocator@4.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
+// android.hardware.graphics.allocator@4.0-service: removed (built from open-source hardware/samsung*)
 
 // android.hardware.graphics.composer@2.4-service: removed (AOSP source module exists)
 
@@ -12562,35 +11873,7 @@ sh_binary {
     soc_specific: true,
 }
 
-cc_prebuilt_binary {
-    name: "secril_config_svc",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/secril_config_svc",
-            ],
-            shared_libs: [
-                "libc",
-                "libcutils",
-                "libsecnativefeature",
-                "libutils",
-                "liblog",
-                "libz",
-                "libsemnativecarrierfeature",
-                "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
+// secril_config_svc: removed (built from open-source hardware/samsung*)
 
 // sh: removed (AOSP source module exists)
 

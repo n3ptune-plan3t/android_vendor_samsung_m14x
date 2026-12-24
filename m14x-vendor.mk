@@ -9,13 +9,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/odm/etc/selinux/precompiled_sepolicy:$(TARGET_COPY_OUT_ODM)/etc/selinux/precompiled_sepolicy \
     vendor/samsung/m14x/proprietary/odm/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256:$(TARGET_COPY_OUT_ODM)/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256 \
     vendor/samsung/m14x/proprietary/odm/etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256:$(TARGET_COPY_OUT_ODM)/etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256 \
-    vendor/samsung/m14x/proprietary/vendor/bin/hw/android.hardware.gatekeeper@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.gatekeeper@1.0-service \
-    vendor/samsung/m14x/proprietary/vendor/bin/hw/android.hardware.security.keymint-service.samsung:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.security.keymint-service.samsung \
-    vendor/samsung/m14x/proprietary/vendor/lib64/libcppcose_rkp-samsung.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcppcose_rkp-samsung.so \
-    vendor/samsung/m14x/proprietary/vendor/lib64/libkeymaster_messages-samsung.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster_messages-samsung.so \
-    vendor/samsung/m14x/proprietary/vendor/lib64/libkeymaster_portable-samsung.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster_portable-samsung.so \
-    vendor/samsung/m14x/proprietary/vendor/lib64/libpuresoftkeymasterdevice-samsung.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpuresoftkeymasterdevice-samsung.so \
-    vendor/samsung/m14x/proprietary/vendor/lib64/libsoft_attestation_cert-samsung.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsoft_attestation_cert-samsung.so \
     vendor/samsung/m14x/proprietary/vendor/etc/SoundBoosterParam.txt:$(TARGET_COPY_OUT_VENDOR)/etc/SoundBoosterParam.txt \
     vendor/samsung/m14x/proprietary/vendor/etc/a2dpsink_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dpsink_audio_policy_configuration.xml \
     vendor/samsung/m14x/proprietary/vendor/etc/audio_effects_sec.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects_sec.xml \
@@ -259,7 +252,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/vendor/firmware/wifi/mx140/debug/hardware/moredump/mb_gnss2wlbt_registers.xml:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140/debug/hardware/moredump/mb_gnss2wlbt_registers.xml \
     vendor/samsung/m14x/proprietary/vendor/firmware/wifi/mx140/debug/hardware/moredump/mb_wlbt2abox_registers.xml:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140/debug/hardware/moredump/mb_wlbt2abox_registers.xml \
     vendor/samsung/m14x/proprietary/vendor/firmware/wifi/mx140/debug/hardware/moredump/mb_wlbt2chub_registers.xml:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140/debug/hardware/moredump/mb_wlbt2chub_registers.xml \
-    vendor/samsung/m14x/proprietary/vendor/firmware/wifi/mx140/debug/hardware/moredump/moredump.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140/debug/hardware/moredump/moredump.bin \
     vendor/samsung/m14x/proprietary/vendor/firmware/wifi/mx140/debug/hardware/moredump/moredump.xml:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140/debug/hardware/moredump/moredump.xml \
     vendor/samsung/m14x/proprietary/vendor/firmware/wifi/mx140/debug/hardware/moredump/moredump/rf_chip_registers.xml:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140/debug/hardware/moredump/moredump/rf_chip_registers.xml \
     vendor/samsung/m14x/proprietary/vendor/firmware/wifi/mx140/debug/hardware/moredump/moredump64.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi/mx140/debug/hardware/moredump/moredump64.txt \
@@ -351,10 +343,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/vendor_dlkm/lib/modules/modules.alias:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.alias \
     vendor/samsung/m14x/proprietary/vendor_dlkm/lib/modules/modules.dep:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.dep \
     vendor/samsung/m14x/proprietary/vendor_dlkm/lib/modules/modules.load:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.load \
-    vendor/samsung/m14x/proprietary/vendor_dlkm/lib/modules/modules.softdep:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.softdep \
-    vendor/samsung/m14x/proprietary/vendor/lib64/libhyper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhyper.so \
-    vendor/samsung/m14x/proprietary/vendor/lib/libuuid.so:$(TARGET_COPY_OUT_VENDOR)/lib/libuuid.so \
-    vendor/samsung/m14x/proprietary/vendor/lib64/libuuid.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libuuid.so
+    vendor/samsung/m14x/proprietary/vendor_dlkm/lib/modules/modules.softdep:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.softdep
 
 PRODUCT_PACKAGES += \
     android.hardware.audio.common@7.0-enums \
@@ -726,4 +715,12 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.security.proca@2.0-service \
     vendor.samsung.hardware.security.vaultkeeper@2.0-service \
     wlbtd \
-    wvkprov
+    wvkprov \
+    android.hardware.security.keymint-service.samsung \
+    libcppcose_rkp-samsung \
+    libhyper_vendor \
+    libkeymaster_messages-samsung \
+    libkeymaster_portable-samsung \
+    libpuresoftkeymasterdevice-samsung \
+    libsoft_attestation_cert-samsung \
+    libuuid_vendor

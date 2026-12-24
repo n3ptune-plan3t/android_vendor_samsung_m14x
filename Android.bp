@@ -8,7 +8,6 @@ soong_namespace {
         "device/samsung/s5e8535-common",
         "hardware/samsung",
         "hardware/samsung_slsi-linaro/exynos",
-        "hardware/samsung_slsi-linaro/exynos/libaudio/audiohal_comv1",
         "hardware/samsung_slsi-linaro/graphics",
         "hardware/samsung_slsi-linaro/interfaces",
     ],
@@ -233,71 +232,7 @@ cc_prebuilt_library_shared {
 
 // audio.primary.default: removed (AOSP source module exists)
 
-cc_prebuilt_library_shared {
-    name: "audio.primary.s5e8535",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/hw/audio.primary.s5e8535.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libprocessgroup",
-                "libexpat",
-                "libaudioproxy2",
-                "libaudio-ril",
-                "libsecaudioinfo",
-                "libSamsungPostProcessConvertor",
-                "librecordalive",
-                "libsecaudiolevel",
-                "libaboxpcmdump",
-                "liblastaboxmsg",
-                "libaudioroute-samsung",
-                "libtinyalsa-samsung",
-                "libaudioparamupdate",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/audio.primary.s5e8535.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libprocessgroup",
-                "libexpat",
-                "libaudioproxy2",
-                "libaudio-ril",
-                "libsecaudioinfo",
-                "libSamsungPostProcessConvertor",
-                "librecordalive",
-                "libsecaudiolevel",
-                "libaboxpcmdump",
-                "liblastaboxmsg",
-                "libaudioroute-samsung",
-                "libtinyalsa-samsung",
-                "libaudioparamupdate",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
+// audio.primary.s5e8535: removed (s5e8535-common builds open-source audio.primary.erd8535)
 
 // audio.r_submix.default: removed (AOSP source module exists)
 

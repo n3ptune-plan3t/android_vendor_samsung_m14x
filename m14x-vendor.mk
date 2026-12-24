@@ -346,7 +346,6 @@ PRODUCT_PACKAGES += \
     libGLES_mali \
     gnss_aidl_lib \
     audio.bluetooth.default \
-    audio.primary.s5e8535 \
     audio.sec_primary.default \
     gatekeeper.s5e8535 \
     hwcomposer.s5e8535 \

@@ -2515,6 +2515,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libhypermotion_core.so",
             ],
             shared_libs: [
+                "libsensorndkbridge_shim",
                 "libutils",
                 "libui",
                 "liblog",
@@ -6399,6 +6400,7 @@ cc_prebuilt_library_shared {
                 "libbase",
                 "liblog",
                 "libui",
+                "libui_shim",
                 "libcamera_metadata",
                 "libutilscallstack",
                 "libexynosutils",
@@ -7945,6 +7947,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libcsc",
                 "libui",
+                "libui_shim",
                 "libc++",
                 "libc",
                 "libm",

@@ -65,7 +65,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/vendor/etc/init/init.vendor.sysfw.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.sysfw.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/lights-default-sec.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lights-default-sec.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/pa_daemon_teegris.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pa_daemon_teegris.rc \
-    vendor/samsung/m14x/proprietary/vendor/etc/init/power-default-sec.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/power-default-sec.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/samsung.hardware.media.c2@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/samsung.hardware.media.c2@1.2-service.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/samsung.software.media.c2@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/samsung.software.media.c2@1.0-service.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/secaudiohalaidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/secaudiohalaidl.rc \
@@ -88,7 +87,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/m14x/proprietary/vendor/etc/init/vendor.samsung.hardware.tlc.iccc@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.tlc.iccc@1.0-service.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/vendor.samsung.hardware.tlc.kg-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.tlc.kg-service.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/vendor.samsung.hardware.tlc.ucm@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.tlc.ucm@2.0-service.rc \
-    vendor/samsung/m14x/proprietary/vendor/etc/init/vendor.samsung.hardware.vibrator-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.vibrator-default.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/vendor.samsung.rilchip.slsi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.rilchip.slsi.rc \
     vendor/samsung/m14x/proprietary/vendor/etc/init/vendor.samsung.rild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.rild.rc \
@@ -627,7 +625,6 @@ PRODUCT_PACKAGES += \
     hyper-default-sec.xml \
     lights-default-sec.xml \
     manifest_android.hardware.drm-service.widevine.xml \
-    power-samsung.xml \
     sec_c2_manifest_default0_1_2.xml \
     secaudiohalaidl_manifest.xml \
     vaultkeeper_manifest.xml \
@@ -644,7 +641,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.thermal@1.0-manifest.xml \
     vendor.samsung.hardware.tlc.iccc@1.0-manifest.xml \
     vendor.samsung.hardware.tlc.kg-manifest.xml \
-    vendor.samsung.hardware.vibrator-default.xml \
     vendor.samsung.hardware.wifi@2.0-service.xml \
     abox_log \
     add.tflite \
@@ -657,7 +653,6 @@ PRODUCT_PACKAGES += \
     fsdbg_vendor \
     android.hardware.drm-service.widevine \
     android.hardware.dumpstate-service \
-    android.hardware.power.samsung-service \
     android.hardware.usb@1.3-service.coral \
     android.hardware.wifi@1.0-service \
     gps \
@@ -683,7 +678,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.tlc.iccc@1.0-service \
     vendor.samsung.hardware.tlc.kg-service \
     vendor.samsung.hardware.tlc.ucm@2.0-service \
-    vendor.samsung.hardware.vibrator-service \
     vendor.samsung.hardware.wifi@2.0-service \
     vendor.samsung_slsi.hardware.ExynosHWCServiceTW@1.0-service \
     vendor.samsung_slsi.hardware.epic@1.0-service \
